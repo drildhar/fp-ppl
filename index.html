@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IndoSummit - Platform Direktori Pendakian Indonesia</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">#</span>
+                IndoSummit
+            </a>
+            <button class="mobile-toggle">=</button>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="explore.html">Explore</a>
+                <div class="nav-auth">
+                    <a href="login.html" class="btn btn-outline btn-sm" style="border-color:rgba(255,255,255,0.3);color:white;">Login</a>
+                    <a href="register.html" class="btn btn-accent btn-sm">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>THE BEAUTY OF INDONESIAN MOUNTAINS</h1>
+            <p>Temukan informasi lengkap gunung, jalur pendakian, dan persyaratan terbaru untuk petualanganmu.</p>
+            <div class="hero-search">
+                <input type="text" placeholder="Cari gunung (contoh: Semeru, Rinjani)...">
+                <button>Cari</button>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-value">150+</div>
+                    <div class="hero-stat-label">Gunung Terdata</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-value">500+</div>
+                    <div class="hero-stat-label">Jalur Pendakian</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-value">12K+</div>
+                    <div class="hero-stat-label">Pendaki Terbantu</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <p style="color:var(--primary);font-weight:600;font-size:14px;letter-spacing:2px;margin-bottom:8px;">EXPLORE</p>
+                <h2>Destinasi Populer</h2>
+                <p>Gunung-gunung favorit para pendaki Indonesia</p>
+            </div>
+
+            <div class="mountain-grid">
+                <!-- Card Semeru -->
+                <div class="mountain-card">
+                    <div class="mountain-card-img" style="background:linear-gradient(135deg,#1a3a2a,#2d6b4a);">
+                        [Gambar Semeru]
+                        <span class="card-badge">Populer</span>
+                    </div>
+                    <div class="mountain-card-body">
+                        <h3>Gunung Semeru</h3>
+                        <div class="location">[Lokasi] Jawa Timur</div>
+                        <div class="quick-info">
+                            <span>[Tinggi] 3.676 mdpl</span>
+                            <span>[Waktu] 3-4 Hari</span>
+                            <span>[Level] Sulit</span>
+                        </div>
+                        <p style="font-size:14px;color:var(--text-light);margin-bottom:12px;">Gunung tertinggi di Pulau Jawa dengan pemandangan Lautan Pasir yang ikonik.</p>
+                        <div class="card-footer">
+                            <div class="rating">[Bintang] 4.8</div>
+                            <a href="detail-gunung.html" class="btn btn-primary btn-sm">Lihat Detail -></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Rinjani -->
+                <div class="mountain-card">
+                    <div class="mountain-card-img" style="background:linear-gradient(135deg,#0f3d25,#1a6b3a);">
+                        [Gambar Rinjani]
+                        <span class="card-badge">Populer</span>
+                    </div>
+                    <div class="mountain-card-body">
+                        <h3>Gunung Rinjani</h3>
+                        <div class="location">[Lokasi] Nusa Tenggara Barat</div>
+                        <div class="quick-info">
+                            <span>[Tinggi] 3.726 mdpl</span>
+                            <span>[Waktu] 3-4 Hari</span>
+                            <span>[Level] Sulit</span>
+                        </div>
+                        <p style="font-size:14px;color:var(--text-light);margin-bottom:12px;">Gunung dengan kaldera dan Danau Segara Anak yang memukau.</p>
+                        <div class="card-footer">
+                            <div class="rating">[Bintang] 4.9</div>
+                            <a href="detail-gunung.html" class="btn btn-primary btn-sm">Lihat Detail -></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Prau -->
+                <div class="mountain-card">
+                    <div class="mountain-card-img" style="background:linear-gradient(135deg,#1a4a2a,#3d7a5a);">
+                        [Gambar Prau]
+                        <span class="card-badge">Pemula</span>
+                    </div>
+                    <div class="mountain-card-body">
+                        <h3>Gunung Prau</h3>
+                        <div class="location">[Lokasi] Jawa Tengah</div>
+                        <div class="quick-info">
+                            <span>[Tinggi] 2.565 mdpl</span>
+                            <span>[Waktu] 1-2 Hari</span>
+                            <span>[Level] Mudah</span>
+                        </div>
+                        <p style="font-size:14px;color:var(--text-light);margin-bottom:12px;">Terkenal dengan padang bunga edelweis dan golden sunrise-nya.</p>
+                        <div class="card-footer">
+                            <div class="rating">[Bintang] 4.7</div>
+                            <a href="detail-gunung.html" class="btn btn-primary btn-sm">Lihat Detail -></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card Bromo -->
+                <div class="mountain-card">
+                    <div class="mountain-card-img" style="background:linear-gradient(135deg,#2a1a0a,#5a3a1a);">
+                        [Gambar Bromo]
+                        <span class="card-badge">Ikonik</span>
+                    </div>
+                    <div class="mountain-card-body">
+                        <h3>Gunung Bromo</h3>
+                        <div class="location">[Lokasi] Jawa Timur</div>
+                        <div class="quick-info">
+                            <span>[Tinggi] 2.329 mdpl</span>
+                            <span>[Waktu] 1 Hari</span>
+                            <span>[Level] Mudah</span>
+                        </div>
+                        <p style="font-size:14px;color:var(--text-light);margin-bottom:12px;">Destinasi wisata gunung berapi paling ikonik dengan lautan pasir.</p>
+                        <div class="card-footer">
+                            <div class="rating">[Bintang] 4.6</div>
+                            <a href="detail-gunung.html" class="btn btn-primary btn-sm">Lihat Detail -></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>IndoSummit</h3>
+                    <p>Platform direktori pendakian gunung terpercaya di Indonesia. Temukan informasi jalur, estimasi biaya, dan tips pendakian terbaik.</p>
+                </div>
+                <div>
+                    <h4>Menu</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Beranda</a>
+                        <a href="explore.html">Destinasi</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Bantuan</h4>
+                    <div class="footer-links">
+                        <a href="#">FAQ</a>
+                        <a href="#">Kontak Kami</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="font-size:14px;margin-bottom:12px;">Dapatkan info pendakian terbaru.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Email Anda">
+                        <button>Langganan</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 IndoSummit. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

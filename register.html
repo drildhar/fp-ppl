@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - IndoSummit</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">#</span>
+                IndoSummit
+            </a>
+            <button class="mobile-toggle">=</button>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore</a>
+                <div class="nav-auth">
+                    <a href="login.html" class="btn btn-outline btn-sm" style="border-color:rgba(255,255,255,0.3);color:white;">Login</a>
+                    <a href="register.html" class="btn btn-accent btn-sm">Register</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Auth Page -->
+    <div class="auth-page">
+        <div class="auth-card">
+            <h1>Daftar Akun</h1>
+            <p class="subtitle">Buat akun IndoSummit dan mulai petualanganmu!</p>
+
+            <form>
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="contoh@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Minimal 8 karakter" required>
+                </div>
+                <div class="form-group">
+                    <label for="confirm-password">Konfirmasi Password</label>
+                    <input type="password" id="confirm-password" placeholder="Ulangi password" required>
+                </div>
+                <div style="margin-bottom:20px;font-size:13px;color:var(--text-light);">
+                    <label style="display:flex;align-items:flex-start;gap:8px;cursor:pointer;">
+                        <input type="checkbox" style="margin-top:2px;" required>
+                        Saya setuju dengan <a href="#" style="color:var(--primary);font-weight:600;">Syarat & Ketentuan</a> dan <a href="#" style="color:var(--primary);font-weight:600;">Kebijakan Privasi</a>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:14px;">Daftar</button>
+            </form>
+
+            <div class="auth-divider">atau daftar dengan</div>
+
+            <button class="btn-google">
+                [Google] Daftar dengan Google
+            </button>
+
+            <div class="auth-footer">
+                Sudah punya akun? <a href="login.html">Masuk Sekarang</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>IndoSummit</h3>
+                    <p>Platform direktori pendakian gunung terpercaya di Indonesia. Temukan informasi jalur, estimasi biaya, dan tips pendakian terbaik.</p>
+                </div>
+                <div>
+                    <h4>Menu</h4>
+                    <div class="footer-links">
+                        <a href="index.html">Beranda</a>
+                        <a href="explore.html">Destinasi</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Bantuan</h4>
+                    <div class="footer-links">
+                        <a href="#">FAQ</a>
+                        <a href="#">Kontak Kami</a>
+                    </div>
+                </div>
+                <div>
+                    <h4>Newsletter</h4>
+                    <p style="font-size:14px;margin-bottom:12px;">Dapatkan info pendakian terbaru.</p>
+                    <div class="footer-newsletter">
+                        <input type="email" placeholder="Email Anda">
+                        <button>Langganan</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 IndoSummit. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
